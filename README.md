@@ -14,7 +14,8 @@ my first touch designer project, a spell simulator with hand tracking using medi
 
 1. Download and install [TouchDesigner](https://derivative.ca/download).
 2. Download the project release and extract the files.
-3. Open the `.toe` file in the extracted folder
-4. Allow camera access if prompted, then use the gestures above to cast spells.
+3. Open the `.toe` file in the extracted folder.
+4. Wait like 10 secs for the camera to start.
+5. Allow camera access if prompted, then use the gestures above to cast spells.
 
 Have fun!!!!!!
